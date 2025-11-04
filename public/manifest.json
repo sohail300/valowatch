@@ -1,0 +1,82 @@
+{
+  "name": "ValoWatch - Valorant Shop Tracker",
+  "short_name": "ValoWatch",
+  "description": "Track your Valorant shop, night market, and get alerts for your favorite skins",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#eb0029",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-US",
+  "dir": "ltr",
+  "categories": ["games", "utilities", "entertainment"],
+  "screenshots": [
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "ValoWatch mobile interface"
+    },
+    {
+      "src": "/screenshot-desktop.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "ValoWatch desktop interface"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Daily Shop",
+      "short_name": "Shop",
+      "description": "View your daily Valorant shop",
+      "url": "/?shortcut=shop",
+      "icons": [
+        {
+          "src": "/shortcut-shop.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Night Market",
+      "short_name": "Market",
+      "description": "Check night market deals",
+      "url": "/?shortcut=market",
+      "icons": [
+        {
+          "src": "/shortcut-market.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
